@@ -1,0 +1,1 @@
+export const NAMES: string[] = ["John", "Tom", "Josh"]
